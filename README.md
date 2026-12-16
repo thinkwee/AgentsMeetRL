@@ -529,6 +529,7 @@ Then just ask, e.g. *"my GRPO search agent's reward is flat but eval keeps dropp
 
 | Github Repo | 🌟 Stars | Date | Org | Paper Link | RL Framework |
 | :----: | :----: | :----: |  :----: | :----: | :----: |
+| [Agentic-RL-A3](https://github.com/Hoyant-Su/Agentic-RL-A3) | <img src="https://img.shields.io/github/stars/Hoyant-Su/Agentic-RL-A3?style=for-the-badge&logo=github&logoColor=white&labelColor=181717&color=ffd700" alt="Stars"> | 2026.05 | Fudan & SJTU & SII | [Paper](https://arxiv.org/abs/2605.08013) | SGLang + PPO (A³) |
 | [Video-Coder](https://github.com/CYWang735/Video-Coder) | <img src="https://img.shields.io/github/stars/CYWang735/Video-Coder?style=for-the-badge&logo=github&logoColor=white&labelColor=181717&color=ffd700" alt="Stars"> | 2026.11 | Academic | [Paper](https://arxiv.org/abs/2611.09894) | uni-agent (veRL) |
 | [SWE-Ladder](https://github.com/sekongger/SWE-Ladder) | <img src="https://img.shields.io/github/stars/sekongger/SWE-Ladder?style=for-the-badge&logo=github&logoColor=white&labelColor=181717&color=ffd700" alt="Stars"> | 2026.10 | Academic | [Paper](https://arxiv.org/abs/2610.33667) | veRL + rLLM |
 | [Self-HPO](https://github.com/MSR-Orchard/Self-HPO) | <img src="https://img.shields.io/github/stars/MSR-Orchard/Self-HPO?style=for-the-badge&logo=github&logoColor=white&labelColor=181717&color=ffd700" alt="Stars"> | 2026.10 | Microsoft Research | [Paper](https://arxiv.org/abs/2610.22791) | slime |
