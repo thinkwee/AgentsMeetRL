@@ -5,7 +5,7 @@
 <div align="center">
 
 ![Base Framework](https://img.shields.io/badge/Base_Framework-34-BFA2DB?style=for-the-badge)
-![General](https://img.shields.io/badge/General-21-4E6813?style=for-the-badge)
+![General](https://img.shields.io/badge/General-22-4E6813?style=for-the-badge)
 ![Search & RAG](https://img.shields.io/badge/Search_&_RAG-53-845C40?style=for-the-badge)
 ![Web & GUI](https://img.shields.io/badge/Web_&_GUI-33-A259FF?style=for-the-badge)
 <br>
@@ -197,6 +197,7 @@ Then just ask, e.g. *"my GRPO search agent's reward is flat but eval keeps dropp
 
 | Github Repo | 🌟 Stars | Date | Org | Paper Link | RL Framework |
 | :----: | :----: | :----: |  :----: | :----: | :----: |
+| [MOPD-Bench](https://github.com/aim-uofa/MOPD-Bench) | <img src="https://img.shields.io/github/stars/aim-uofa/MOPD-Bench?style=for-the-badge&logo=github&logoColor=white&labelColor=181717&color=ffd700" alt="Stars"> | 2026.12 | Zhejiang University (AIM) / Ant Group | [Paper](https://arxiv.org/abs/2612.36522) | veRL / verl-agent (GPU & TPU) |
 | [T2PO](https://github.com/WillDreamer/T2PO) | <img src="https://img.shields.io/github/stars/WillDreamer/T2PO?style=for-the-badge&logo=github&logoColor=white&labelColor=181717&color=ffd700" alt="Stars"> | 2026.5 | Academic (ICML 2026 Spotlight) | [Paper](https://arxiv.org/abs/2605.02178) | veRL |
 | [StraTA](https://github.com/xxyQwQ/StraTA) | <img src="https://img.shields.io/github/stars/xxyQwQ/StraTA?style=for-the-badge&logo=github&logoColor=white&labelColor=181717&color=ffd700" alt="Stars"> | 2026.5 | Shanghai AI Lab / Oxford / Multi-institution | [Paper](https://arxiv.org/abs/2605.06642) | rLLM |
 | [SDAR](https://github.com/ZJU-REAL/SDAR) | <img src="https://img.shields.io/github/stars/ZJU-REAL/SDAR?style=for-the-badge&logo=github&logoColor=white&labelColor=181717&color=ffd700" alt="Stars"> | 2026.5 | Zhejiang University (ZJU-REAL) | [Paper](https://arxiv.org/abs/2605.15155) | veRL (GiGPO-based) |
@@ -224,6 +225,7 @@ Then just ask, e.g. *"my GRPO search agent's reward is flat but eval keeps dropp
 
 | Github Repo | RL Algorithm | Single/Multi Agent | Outcome/Process Reward | Single/Multi Turn | Task | Reward Type | Tool usage |
 | :----: | :----: | :----: | :----: | :----: | :----: | :----: | :----: |
+| [MOPD-Bench](https://github.com/aim-uofa/MOPD-Bench) | 10 OPD / MOPD variants consolidating 6 GRPO teachers | Single | Both (dense token teacher + outcome eval) | Both (Multi-turn Agentic + Single-turn) | ALFWorld / WebShop / Search-QA + Math / Code / IF (14 benchmarks) | Rule + External | Yes (interactive env actions, E5/FAISS search) |
 | [T2PO](https://github.com/WillDreamer/T2PO) | T²PO (token+turn uncertainty-guided) | Single | Both | Multi | WebShop/ALFWorld/SearchQA/Embody/Game | Rule | Yes (search, web, embodied) |
 | [StraTA](https://github.com/xxyQwQ/StraTA) | Hierarchical GRPO + Strategic Trajectory Abstraction | Single | Outcome | Multi | ALFWorld (93.1%)/WebShop (84.2%)/SciWorld (63.5%) | Rule + Model (self-judge) | Yes (interactive long-horizon envs) |
 | [SDAR](https://github.com/ZJU-REAL/SDAR) | Self-Distilled Agentic RL (GRPO + gated OPSD) | Single | Outcome | Multi | ALFWorld/WebShop/Search-QA | Rule | Yes (interactive envs) |
