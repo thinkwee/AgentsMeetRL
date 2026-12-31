@@ -4,25 +4,25 @@
 
 <div align="center">
 
-![Base Framework](https://img.shields.io/badge/Base_Framework-34-BFA2DB?style=for-the-badge)
+![Base Framework](https://img.shields.io/badge/Base_Framework-35-BFA2DB?style=for-the-badge)
 ![General](https://img.shields.io/badge/General-22-4E6813?style=for-the-badge)
 ![Search & RAG](https://img.shields.io/badge/Search_&_RAG-53-845C40?style=for-the-badge)
 ![Web & GUI](https://img.shields.io/badge/Web_&_GUI-33-A259FF?style=for-the-badge)
 <br>
 ![Tool](https://img.shields.io/badge/Tool-31-D89F7B?style=for-the-badge)
-![Code & SWE](https://img.shields.io/badge/Code_&_SWE-31-A47B67?style=for-the-badge)
+![Code & SWE](https://img.shields.io/badge/Code_&_SWE-32-A47B67?style=for-the-badge)
 ![Reasoning](https://img.shields.io/badge/Reasoning-18-FF69B4?style=for-the-badge)
 ![Multi-Agent](https://img.shields.io/badge/Multi--Agent-16-1F4CAD?style=for-the-badge)
 <br>
 ![Memory](https://img.shields.io/badge/Memory-10-007a88?style=for-the-badge)
 ![Embodied](https://img.shields.io/badge/Embodied-9-C0C5CE?style=for-the-badge)
 ![Domain-Specific](https://img.shields.io/badge/Domain--Specific-16-ffc884?style=for-the-badge)
-![Reward & Training](https://img.shields.io/badge/Reward_&_Training-17-9B59B6?style=for-the-badge)
+![Reward & Training](https://img.shields.io/badge/Reward_&_Training-18-9B59B6?style=for-the-badge)
 <br>
 ![Safety](https://img.shields.io/badge/Safety-11-E74C3C?style=for-the-badge)
 ![VLM Agent](https://img.shields.io/badge/VLM_Agent-34-2ECC71?style=for-the-badge)
-![Self-Evolution](https://img.shields.io/badge/Self--Evolution-22-F39C12?style=for-the-badge)
-![Environment](https://img.shields.io/badge/Environment-71-FA5A4C?style=for-the-badge)
+![Self-Evolution](https://img.shields.io/badge/Self--Evolution-25-F39C12?style=for-the-badge)
+![Environment](https://img.shields.io/badge/Environment-73-FA5A4C?style=for-the-badge)
 
 </div>
 
@@ -34,15 +34,13 @@
 
 # When LLM Agents Meet Reinforcement Learning
 
-**AgentsMeetRL** is an awesome list that summarizes **open-source repositories** for training LLM Agents using reinforcement learning:
- - 🤖 The criteria for identifying an agent project are that it must have at least one of the following: multi-turn interactions or tool use (so TIR projects, Tool-Integrated Reasoning, are considered in this repo).
- - ⚠️ This project is based on code analysis from open-source repositories using LLM coding agents, which may contain unfaithful cases. Although manually reviewed, there may still be omissions. If you find any errors, please don't hesitate to let us know immediately through issues or PRs - we warmly welcome them!
- - 🚀 We particularly focus on the reinforcement learning frameworks, RL algorithms, rewards, and environments that projects depend on, for everyone's reference on how these excellent open-source projects make their technical choices. See [Click to view technical details] under each table.
- - 📅 Last updated: 2026-11-16
- - 🤗 Feel free to submit your own projects anytime - we welcome contributions!
- - 📚 If you find this repository helpful for your research, please cite it via the **"Cite this repository"** button on the right sidebar.
+**AgentsMeetRL** curates open-source RL projects for LLM agents that interact over multiple turns or use tools, including tool-integrated reasoning. The tables cover frameworks, algorithms, rewards, and environments, with implementation notes under each category.
 
-Taxonomy:
+Last updated **2026-12-31**. Category badges count GitHub repository rows. Issues, PRs, and citations via [CITATION.cff](CITATION.cff) are welcome.
+
+<details>
+<summary>Taxonomy and reward types</summary>
+
  - **Base Framework**: General-purpose RL training frameworks for LLM agents (e.g., veRL, OpenRLHF, trl)
  - **General/MultiTask**: Agent systems trained/evaluated across multiple tasks or environments
  - **Search & RAG**: Search-augmented reasoning agents that use retrieval tools to enhance LLM reasoning
@@ -60,24 +58,27 @@ Taxonomy:
  - **Self-Evolution**: Agents that self-evolve via RL feedback loops (⚠️ definition still evolving in the community)
  - **Environment**: Benchmarks, gyms, and sandbox environments for agent training/evaluation
 
-Some Enumeration:
- - Enumeration for Reward Type:
-   - External Verifier: e.g., a compiler or math solver
-   - Rule-Based: e.g., a LaTeX parser with exact match scoring
-   - Model-Based: e.g., a trained verifier LLM or reward LLM
-   - Custom
+Reward types include external verifiers (e.g., compilers), rules (e.g., exact match), models (e.g., learned judges), and custom rewards. The technical notes are based on code inspection with LLM assistance and manual review.
 
----
+</details>
 
 ## Updates
-- 📢 **2026-11 Update**: Added 45 new repositories across 14 categories, mostly Oct–Nov 2026 (Reward & Training +5 [Mosaic/ConCal/FocalRL/DARS, plus SAPO promoted from Under Review now that its training code is out], Tool-Use +5 [StateAlign/Agent-R2/ToolOPD/ECHO, plus Alibaba qqr's Rollout-Time Intervention], Code & SWE +5 [Video-Coder/SWE-Ladder/Self-HPO/SPROUT/AutoEnvScaling], Domain-Specific +4 [AlphaBet forecasting, BIRD-RL/HarnessSQL text-to-SQL, Legal-R1], VLM Agent +4 [ModalSearcher/Neos/OneSearch-VL/VideoResearchAgent], Self-Evolution +4 [RSIPO/Self-Distillation-AgentRL/SkillScaffold/EvoHarness-RL], Environment +4 [CAMG-II/miroir/WebHarbor/WildAWM], Base Framework +3 [HarborRL/ForkRL/Canopy], Search & RAG +3 [Axion 1.0/PatternBloom, plus EviBack promoted from Under Review], Memory +2 [MemPilot/AMBER], Embodied +2 [PEAR/AgenticRoboRL], Safety +2 [PROBE, plus catch-up of SEMA], Multi-Agent RL +1 [OPSD4MAS], Web & GUI +1 [CUA-Lite]). Every repo was opened and its file tree checked for real RL-training (or executable-environment) code, and every arXiv ID was checked against the arXiv API. Left out: papers whose code is README-only or not yet public (Harness-Scaling, TACA, WorkRover, MAI-Gym, ToolSpace, CUA-Master, RUBAS, CodeLift, LEAD-RL, OpenMobile-2), single-turn/non-agentic work (EvoMemState, GroundGUI, SWE-Critix), and a few small verl-agent forks with no paper yet.
-- 📢 **2026-10 Update**: Added 3 new repositories (Base Framework +1 [LoongSage, Baidu's production-scale async agentic-RL framework on Megatron-Core + SGLang], Environment +2 [MIMESIS, a trained user simulator used as a multi-turn RL environment; plus catch-up of Endless Terminals, procedurally generated terminal-agent RL environments]), on top of the community-contributed DRACO (Reward & Training) merged in September. Each repo was opened and confirmed to contain real RL-training code. SAPO was added to Under Review (repo is README-only so far); many Sep–Oct papers (e.g. RLVR for Small Search Agents, HazardAuditor, T1, Qwen-Planner-Agent, ARISE-RL, TRCA) were left out because their code is not yet public. None of the previous Under Review items have released RL training code yet.
-- 📢 **2026-08 Update**: Added 23 new repositories across 9 categories (Environment +8 [Echoverse/PAST-Bench/PatientAgentBench/LegalWorld/Evo-Bench/DocOps/ScrambleToolBench/DigiWorld], Search & RAG +5 [EviSD/GTA-RAG/LAPO, plus catch-up of GrepSeek/PyRAG], Base Framework +3 [Molt, AReno, and catch-up of Microsoft Orchard], Self-Evolution +2 [AgentOPSD/BaT], Code & SWE +1 [Lego-RL, harness-native RL inside Claude Code/OpenHands/OpenCode], Reward & Training +1 [Agent-G²], VLM Agent +1 [InSight-doc], Memory +1 [MemPrism], Tool-Use +1 [MUA-RL, promoted from Under Review — its code had in fact been public since 2025.8]). Every repo was opened and confirmed to contain real RL-training (or executable-environment) code. Papers whose code is still unreleased were left out (Qwen-UI-Agent, Qwen-CUA, UI-Mate, SearchMaster, RoMeRL, Agon, SINKFLEX-RL, GRASP, MAVEN, EviBack, ChemWorld) — see Under Review. Notably **no** qualifying new Safety, Embodied, or Multi-Agent RL repos appeared this window: that crop was uniformly SFT-only, inference-only, or code-withheld.
-- 📢 **2026-07 Update**: Added 13 new repositories from late-Jun–Jul 2026 across 8 categories (Self-Evolution +3 [SEED/OPID/UCOB, the on-policy-distillation-for-agentic-RL line], VLM Agent +2 [VTS/VSeek, long-video search agents], Tool-Use +2 [Tool-RL-Box; plus catch-up of AWorld-RL], Environment +2 [SETA terminal envs, OpenAgent tool-generalization sandbox], Web & GUI +1 [SCALE-CUA], Embodied +1 [REAL], Memory +1 [Supersede], Domain-Specific +1 [FaithMed]). Every entry was verified by opening the repo and confirming real RL-training (or environment) code — papers whose code is not yet released (EvoCUA-1.5, DeepSearch-World, CompactionRL, GUICrafter, VideoSearcher, Xiaomi-GUI-0) were deliberately left out.
-- 📢 **2026-06 Update**: Added 43 new repositories across 11 categories (VLM Agent +8, Search & RAG +7, Environment +6, Reward & Training +4, Base Framework/Tool-Use/Self-Evolution/Embodied +3 each, Web & GUI/Code & SWE/Domain-Specific +2 each). New since the last update: Harness-1, FastContext, OpenWebRL, Polar, AgentJet, HarnessX, APPO, SPADER, DeepRubric, Embodied-R1.5, SIRI; plus catch-up of earlier-2026 misses (Vision-DeepResearch, ARM-Thinker, PyVision-RL, Gen-Searcher, DataMind, Tool-R0, Agent World Model, VisGym, Gym-Anything, ChemCraft, OpAgent, etc.).
-- 📢 **2026-05 Update**: Added 17 new repositories from Apr–May 2026 across 11 categories (notably General/MultiTask +4 [SkillZero/T²PO/SDAR/StraTA, mostly ZJU-REAL & related agentic RL methods], VLM Agent +3 [MTA-Agent/ParaVT/OpenSearch-VL, multimodal deep search & video tool use], Web & GUI +2 [ClawGUI/ToolCUA]). Moved CoEvolve to "Under Review" (code not yet released).
-- 📢 **2026-04 Update**: Added 67 new repositories covering Apr 2025 – Apr 2026 across nearly every category (notably VLM Agent +9, Search & RAG +10, Web & GUI +7, Tool-Use +7). Also reclassified SkyRL (→ General) and SPIRAL (→ Multi-Agent), and updated the VAGEN entry to its NeurIPS'25 upstream repo.
-- 📢 **2026-03 Update**: Restructured taxonomy from 12 to 16 categories (added Multi-Agent RL, Reward & Training, Safety, VLM Agent, Self-Evolution, Domain-Specific; merged GUI into Web & GUI; retired TextGame/Biomedical). Added ~70 new repositories covering Sep 2025 – Mar 2026, growing the total from ~134 to 205.
+
+- **December 2026** added ArtRL (online task rewriting), plus two earlier releases: Geodesic (terminal-agent GRPO) and AgenticRL-Bench (executable Harbor tasks, updated in December). Seven community entries also landed this month, including MOPD-Bench, Agentic-RL-A3, and ChronoVM.
+
+<details>
+<summary>Previous updates</summary>
+
+- **November 2026** added 45 repositories across 14 categories, including Mosaic, StateAlign, SWE-Ladder, ModalSearcher, and WebHarbor. SAPO and EviBack moved out of Under Review.
+- **October 2026** added LoongSage, MIMESIS, and Endless Terminals.
+- **August 2026** added 23 repositories across nine categories, including Molt, Lego-RL, MemPrism, and MUA-RL.
+- **July 2026** added 13 repositories across eight categories, including SEED, VSeek, SCALE-CUA, and SETA.
+- **June 2026** added 43 repositories across 11 categories, including AgentJet, HarnessX, OpenWebRL, and DeepRubric.
+- **May 2026** added 17 repositories across 11 categories, including SkillZero, T²PO, and ClawGUI.
+- **April 2026** added 67 repositories and reclassified SkyRL and SPIRAL.
+- **March 2026** expanded the taxonomy to 16 categories and grew the catalog to 205 entries.
+
+</details>
 
 ## 🤖 Use as a Claude Code Skill
 
@@ -118,6 +119,7 @@ Then just ask, e.g. *"my GRPO search agent's reward is flat but eval keeps dropp
 | :----: | :----: | :----: |  :----: | :----: |
 | [ForkRL](https://github.com/WukLab/ForkRL) | <img src="https://img.shields.io/github/stars/WukLab/ForkRL?style=for-the-badge&logo=github&logoColor=white&labelColor=181717&color=ffd700" alt="Stars"> | 2026.11 | UCSD (WukLab) | [Paper](https://arxiv.org/abs/2611.10453) |
 | [HarborRL](https://github.com/datamllab/HarborRL) | <img src="https://img.shields.io/github/stars/datamllab/HarborRL?style=for-the-badge&logo=github&logoColor=white&labelColor=181717&color=ffd700" alt="Stars"> | 2026.10 | Rice University (DATA Lab) | -- |
+| [Geodesic](https://github.com/anglenexus/geodesic) | <img src="https://img.shields.io/github/stars/anglenexus/geodesic?style=for-the-badge&logo=github&logoColor=white&labelColor=181717&color=ffd700" alt="Stars"> | 2026.10 | AngleNexus | -- |
 | [Canopy](https://github.com/FarrenZhang/canopy-rl) | <img src="https://img.shields.io/github/stars/FarrenZhang/canopy-rl?style=for-the-badge&logo=github&logoColor=white&labelColor=181717&color=ffd700" alt="Stars"> | 2026.10 | HKUST / Tencent | -- |
 | [LoongSage](https://github.com/baidu-baige/LoongSage) | <img src="https://img.shields.io/github/stars/baidu-baige/LoongSage?style=for-the-badge&logo=github&logoColor=white&labelColor=181717&color=ffd700" alt="Stars"> | 2026.8 | Baidu (BAIGE) | -- |
 | [Libra](https://github.com/NetX-lab/Libra) | <img src="https://img.shields.io/github/stars/NetX-lab/Libra?style=for-the-badge&logo=github&logoColor=white&labelColor=181717&color=ffd700" alt="Stars"> | 2026.8 | NetX Lab | [Paper](https://arxiv.org/abs/2606.03077) |
@@ -156,6 +158,7 @@ Then just ask, e.g. *"my GRPO search agent's reward is flat but eval keeps dropp
 
 | Github Repo | RL Algorithm | Single/Multi Agent | Outcome/Process Reward | Single/Multi Turn | Task | Reward Type | Tool usage |
 | :----: | :----: | :----: | :----: | :----: | :----: | :----: | :----: |
+| [Geodesic](https://github.com/anglenexus/geodesic) | GRPO (LoRA via Miles) | Single | Outcome | Multi | Terminal-Bench 2.1 post-training with Harbor sandboxes and a shared serving/training GPU | External Verifier | Yes (terminal) |
 | [ForkRL](https://github.com/WukLab/ForkRL) | GRPO | Single | Outcome | Multi | Faster agentic-RL rollouts via whole-workspace forking (OSWorld/web) | External Verifier | Yes (computer-use / tool-call prefix caching) |
 | [HarborRL](https://github.com/datamllab/HarborRL) | GRPO/DAPO/REINFORCE + OPD (slime or native trainer) | Single | Both | Multi | Lightweight agentic RL over Harbor-format sandboxed tasks (Terminal-Bench/SWE) with 40+ harnesses | External Verifier | Yes (sandbox shell/code, agent harnesses) |
 | [Canopy](https://github.com/FarrenZhang/canopy-rl) | PPO/GRPO (system-level, tree-aware rollout scheduling on verl) | Single | Outcome | Multi | Prefix-sharing-aware scheduling of multi-turn agent rollouts | External Verifier | Yes (tool-calling rollouts) |
@@ -817,6 +820,7 @@ Then just ask, e.g. *"my GRPO search agent's reward is flat but eval keeps dropp
 
 | Github Repo | 🌟 Stars | Date | Org | Paper Link | Focus |
 | :----: | :----: | :----: |  :----: | :----: | :----: |
+| [ArtRL](https://github.com/facebookresearch/ArtRL) | <img src="https://img.shields.io/github/stars/facebookresearch/ArtRL?style=for-the-badge&logo=github&logoColor=white&labelColor=181717&color=ffd700" alt="Stars"> | 2026.12 | Meta and collaborators | [Paper](https://arxiv.org/abs/2612.21970) | Online task difficulty adaptation |
 | [Mosaic](https://github.com/LARK-AI-Lab/Mosaic) | <img src="https://img.shields.io/github/stars/LARK-AI-Lab/Mosaic?style=for-the-badge&logo=github&logoColor=white&labelColor=181717&color=ffd700" alt="Stars"> | 2026.10 | LARK-AI-Lab | [Paper](https://arxiv.org/abs/2610.22174) | Multi-session credit assignment |
 | [ConCal](https://github.com/Yingjian-Chen/ConCal) | <img src="https://img.shields.io/github/stars/Yingjian-Chen/ConCal?style=for-the-badge&logo=github&logoColor=white&labelColor=181717&color=ffd700" alt="Stars"> | 2026.10 | Academic | [Paper](https://arxiv.org/abs/2610.37195) | Step-level action-value calibration |
 | [FocalRL](https://github.com/microsoft/FocalRL) | <img src="https://img.shields.io/github/stars/microsoft/FocalRL?style=for-the-badge&logo=github&logoColor=white&labelColor=181717&color=ffd700" alt="Stars"> | 2026.10 | Microsoft | -- | Focal credit assignment / local repair rewards |
@@ -840,6 +844,7 @@ Then just ask, e.g. *"my GRPO search agent's reward is flat but eval keeps dropp
 
 | Github Repo | RL Algorithm | Single/Multi Agent | Outcome/Process Reward | Single/Multi Turn | Task | Reward Type | Tool usage |
 | :----: | :----: | :----: | :----: | :----: | :----: | :----: | :----: |
+| [ArtRL](https://github.com/facebookresearch/ArtRL) | Online RL with asynchronous task rewriting (TorchTitan / Tinker) | Single | Outcome | Multi | Adapts terminal tasks using rollout traces, with a separate agent writing the verifiers | External Verifier | Yes (terminal sandbox) |
 | [Mosaic](https://github.com/LARK-AI-Lab/Mosaic) | GRPO with per-session advantages | Both | Both | Multi | Search agents with context compaction & sub-agent forking | Rule-Based | Yes (search, compaction, sub-agent) |
 | [ConCal](https://github.com/Yingjian-Chen/ConCal) | GiGPO extension (continuation sharing) | Single | Both | Multi | ALFWorld/WebShop/Sokoban/AppWorld | Rule-Based | Yes (env actions) |
 | [FocalRL](https://github.com/microsoft/FocalRL) | GRPO (Miles) with branching from pre-error states | Single | Both | Multi | Ultra-long-horizon deep research (BrowseComp) & SWE | Model + External Verifier | Yes (web search/browse, SWE sandbox) |
@@ -1046,6 +1051,7 @@ Then just ask, e.g. *"my GRPO search agent's reward is flat but eval keeps dropp
 | Github Repo | 🌟 Stars | Date | Org | Task |
 | :----: | :----: | :----: |  :----: | :----: |
 | [ChronoVM](https://github.com/apenugon/chronovm) | <img src="https://img.shields.io/github/stars/apenugon/chronovm?style=for-the-badge&logo=github&logoColor=white&labelColor=181717&color=ffd700" alt="Stars"> | 2026.12 | ChronoVM | Bare-metal Linux 6.12 KVM microVM sandbox for RLVR/SWE-bench rollouts (~2 ms Merkle RAM+disk tree forks, 3-way merge, verifiable SHA-256 receipts, Python SDK + MCP + RLVR cookbook) |
+| [AgenticRL-Bench](https://github.com/eigent-ai/agenticrl-bench) | <img src="https://img.shields.io/github/stars/eigent-ai/agenticrl-bench?style=for-the-badge&logo=github&logoColor=white&labelColor=181717&color=ffd700" alt="Stars"> | 2026.11 | Environment Lab (Eigent AI) | 22 Harbor tasks for evaluating agentic RL engineering, including training recipe selection, infrastructure debugging, and evaluation. [Report](https://agenticrl-bench.env-lab.ai/blog/agentic-rl-bench) |
 | [CAMG-II](https://github.com/jd-opensource/CodingAgentMemoryGym) | <img src="https://img.shields.io/github/stars/jd-opensource/CodingAgentMemoryGym?style=for-the-badge&logo=github&logoColor=white&labelColor=181717&color=ffd700" alt="Stars"> | 2026.11 | JD | Long-horizon file-as-memory env suite (Shop/Coding/AutoResearch/Visual) with verl PPO + OPD recipes; [Paper](https://arxiv.org/abs/2611.14009) |
 | [miroir](https://github.com/raphaelDkhn/miroir) | <img src="https://img.shields.io/github/stars/raphaelDkhn/miroir?style=for-the-badge&logo=github&logoColor=white&labelColor=181717&color=ffd700" alt="Stars"> | 2026.11 | Independent | Turns Dockerised products (Gitea, CRM, …) into resettable, state-diff-graded agentic RL envs via OpenEnv/MCP; TRL GRPO example |
 | [WebHarbor](https://github.com/aiming-lab/WebHarbor) | <img src="https://img.shields.io/github/stars/aiming-lab/WebHarbor?style=for-the-badge&logo=github&logoColor=white&labelColor=181717&color=ffd700" alt="Stars"> | 2026.11 | UNC (AIMING Lab) | 153 real websites docked as Docker images, 2,288 RL training tasks for GUI/web agents; [Paper](https://arxiv.org/abs/2611.03634) |
@@ -1119,6 +1125,7 @@ Then just ask, e.g. *"my GRPO search agent's reward is flat but eval keeps dropp
 | [TextWorld](https://github.com/microsoft/TextWorld) | <img src="https://img.shields.io/github/stars/microsoft/TextWorld?style=for-the-badge&logo=github&logoColor=white&labelColor=181717&color=ffd700" alt="Stars"> | 2018.6 | Microsoft Research | TextGame |
 
 ## Under Review/Waiting for Open Source
+- [From Refined Skills to Better Agents: Rewarding Skill Adherence](https://arxiv.org/abs/2612.08883) (rubric-based agent RL reward; public training code not located)
 - [Harness Scaling](https://arxiv.org/abs/2610.29458) (RUCAIBox — repo is README-only)
 - [MAI-Gym](https://arxiv.org/abs/2610.20939) (Tongyi-MAI — framework source "coming soon")
 - [ToolSpace](https://arxiv.org/abs/2611.05036) (environments/benchmark released, no RL training scripts)
